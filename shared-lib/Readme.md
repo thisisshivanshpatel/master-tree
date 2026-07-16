@@ -1,3 +1,3 @@
 # sub tree
 
-- inside master tree
+- inside subtree tree
